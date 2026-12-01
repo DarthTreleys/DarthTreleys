@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Darth Treleys a spanish cybersecurity technician. ^^
+- 👋 Hi, I’m Treleys a spanish cybersecurity junior technician. ^^
 - 👀 I’m interested in protecting digital systems and guaranteeing the privacy of their users.
 - 🌱 Cisco Badges: Credly, CCNA: Intro to Networks, Cybersecurity Associate.
 - 📝 Formation: Advanced Vocational Training Course in Systems and Networks Administration (Cybersecurity) (2023-2025), network technician in a public highschool (2025-now).
